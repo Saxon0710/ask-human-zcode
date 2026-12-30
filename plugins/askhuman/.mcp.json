@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "askhuman": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp-launcher.mjs"],
+      "cwd": "${CLAUDE_PROJECT_DIR}",
+      "env": {
+        "ASKHUMAN_BINARY": "${user_config.binary_path}"
+      },
+      "timeoutMs": 86400000
+    }
+  }
+}

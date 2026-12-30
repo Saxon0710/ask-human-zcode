@@ -1,0 +1,19 @@
+{
+  "name": "askhuman",
+  "version": "0.1.0",
+  "description": "Human-in-the-loop for ZCode via AskHuman: send questions, approval requests, structured choices and end-of-task handoffs to the human's AskHuman desktop, phone or chat apps, and get their answer back as tool results.",
+  "author": {
+    "name": "AskHuman"
+  },
+  "license": "MIT",
+  "skills": "./skills",
+  "commands": "./commands",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "binary_path": {
+      "type": "string",
+      "default": "",
+      "description": "Optional absolute path to the AskHuman executable (AskHuman or AskHuman.exe). Leave empty to resolve ASKHUMAN_BINARY, the npm package \"askhuman\", PATH and common install locations automatically."
+    }
+  }
+}

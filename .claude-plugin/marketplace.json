@@ -1,0 +1,26 @@
+{
+  "name": "ask-human-zcode",
+  "plugins": [
+    {
+      "name": "askhuman",
+      "source": "./plugins/askhuman",
+      "version": "0.1.0",
+      "description": "Human-in-the-loop for ZCode via AskHuman: send questions, approval requests, structured choices and end-of-task handoffs to the human's AskHuman desktop, phone or chat apps, and get their answer back as tool results.",
+      "displayName": "AskHuman",
+      "displayName_i18n": {
+        "zh-CN": "AskHuman 人工确认"
+      },
+      "description_i18n": {
+        "zh-CN": "通过 AskHuman 向人类发起提问、审批与结构化选择，支持桌面端、手机与聊天应用接收回复。"
+      },
+      "category": "developer-tools",
+      "keywords": [
+        "askhuman",
+        "human-in-the-loop",
+        "approval",
+        "mcp",
+        "zcode-plugin"
+      ]
+    }
+  ]
+}
